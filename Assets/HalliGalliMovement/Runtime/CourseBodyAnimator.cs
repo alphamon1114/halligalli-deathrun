@@ -16,12 +16,29 @@ namespace HalliGalli.Movement
                 if(name=="Kick")s.AddMixingTransform(bones.First(t=>t.name=="RightUpLeg"),true);
             }
         }
-        void Update(){if(!animationPlayer)return;string next=seated?"Seated":!motor.Grounded?(motor.Velocity.y>.5f?"Jump":"Fall"):motor.HorizontalSpeed<.15f?"Idle":motor.IsRunning?"RunForward":"WalkForward";
+        void Update(){
+            if(!animationPlayer)return;
+            float speed=motor.HorizontalSpeed;
+            bool crouched=motor.BodyHeight<(motor.profile.standingHeight+motor.profile.crouchingHeight)*.5f;
+            string next;
+            if(seated)next="Seated";
+            else if(crouched){
+                if(!motor.Grounded||speed<.15f)next="CrouchIdle";
+                else {
+                    Vector3 local=transform.InverseTransformDirection(motor.Velocity);
+                    next=Mathf.Abs(local.x)>Mathf.Abs(local.z)
+                        ?(local.x>0?"CrouchWalkRight":"CrouchWalkLeft")
+                        :(local.z>=0?"CrouchWalkForward":"CrouchWalkBack");
+                }
+            }
+            else next=!motor.Grounded?(motor.Velocity.y>.5f?"Jump":"Fall"):speed<.15f?"Idle":motor.IsRunning?"RunForward":"WalkForward";
             if(next!=locomotion){animationPlayer.CrossFade(next,.07f);locomotion=next;}
             bool attacking=!seated&&combat.IsAttacking,reacting=!seated&&receiver.IsReacting&&!attacking;
             var lasso=GetComponent<LassoTool>();bool roping=lasso&&!seated&&!motor.Stunned&&!attacking&&!reacting&&lasso.Motion!="";
+            float rate=crouched&&!seated&&motor.Grounded&&speed>=.15f?Mathf.Clamp(speed/Mathf.Max(motor.profile.crouchSpeed,.1f),.45f,1.8f)
+                :next=="RunForward"?Mathf.Clamp(speed/7.5f,.45f,1.5f):next=="WalkForward"?Mathf.Clamp(speed/4.5f,.45f,1.5f):1;
             foreach(AnimationState s in animationPlayer){if(s.layer>0){s.enabled=s.layer==1?(attacking&&s.name==combat.CurrentAttack.ToString()||roping&&s.name==lasso.Motion):reacting&&s.name==receiver.ReactionName;s.weight=s.enabled?1:0;if(s.enabled)s.time=s.layer==1?(roping?lasso.MotionTime:combat.Elapsed):receiver.ReactionElapsed;}
-                else s.speed=next=="RunForward"?Mathf.Clamp(motor.HorizontalSpeed/7.5f,.45f,1.5f):next=="WalkForward"?Mathf.Clamp(motor.HorizontalSpeed/4.5f,.45f,1.5f):1;}
+                else s.speed=rate;}
         }
     }
 }

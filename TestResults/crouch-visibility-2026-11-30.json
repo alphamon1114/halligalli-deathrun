@@ -1,0 +1,1018 @@
+{
+  "utc": "2026-11-30T01:37:41.680Z",
+  "unity": "6000.6.0f1",
+  "build": {
+    "version": "1.0.14",
+    "protocol": 46,
+    "kind": "local-unpublished",
+    "succeeded": true,
+    "assemblySha256": "a6928b0cb23fda563c0ab34a5f8da642a965b1380d6c29a7cabcb3f4290ba265"
+  },
+  "transport": "two graphical Windows players over localhost loopback",
+  "stateChecks": {
+    "passed": 11,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "Both peers start seated",
+        "passed": true
+      },
+      {
+        "name": "Guest crouch reaches host",
+        "passed": true
+      },
+      {
+        "name": "Guest uncrouch reaches host",
+        "passed": true
+      },
+      {
+        "name": "Crouch walking forward",
+        "passed": true,
+        "detail": {
+          "hostVelocity": {
+            "x": 0,
+            "y": -2,
+            "z": 2.200000047683716
+          },
+          "guestVelocity": {
+            "x": 0,
+            "y": -2,
+            "z": 2.200000047683716
+          }
+        }
+      },
+      {
+        "name": "Crouch walking back",
+        "passed": true,
+        "detail": {
+          "hostVelocity": {
+            "x": 0,
+            "y": -2,
+            "z": -2.200000047683716
+          },
+          "guestVelocity": {
+            "x": 0,
+            "y": -2,
+            "z": -2.200000047683716
+          }
+        }
+      },
+      {
+        "name": "Crouch walking left",
+        "passed": true,
+        "detail": {
+          "hostVelocity": {
+            "x": -2.200000047683716,
+            "y": -2,
+            "z": 0
+          },
+          "guestVelocity": {
+            "x": -2.200000047683716,
+            "y": -2,
+            "z": 0
+          }
+        }
+      },
+      {
+        "name": "Crouch walking right",
+        "passed": true,
+        "detail": {
+          "hostVelocity": {
+            "x": 2.200000047683716,
+            "y": -2,
+            "z": 0
+          },
+          "guestVelocity": {
+            "x": 2.200000047683716,
+            "y": -2,
+            "z": 0
+          }
+        }
+      },
+      {
+        "name": "Air crouch remains synchronized",
+        "passed": true,
+        "detail": {
+          "velocity": {
+            "x": 0,
+            "y": 3.924553871154785,
+            "z": 0
+          }
+        }
+      },
+      {
+        "name": "Chair seating still reaches both peers",
+        "passed": true
+      },
+      {
+        "name": "Host crouch reaches guest",
+        "passed": true
+      },
+      {
+        "name": "Host uncrouch reaches guest",
+        "passed": true
+      }
+    ]
+  },
+  "visualObservations": [
+    "Guest visible squat and return to standing",
+    "Four directional crouch-walk poses",
+    "Compressed airborne posture",
+    "Chair sitting takes precedence over crouch",
+    "Host visible squat and return to standing on guest"
+  ],
+  "captureDirectory": "Build/CrouchVisibility20261130/network",
+  "captures": [
+    {
+      "image": "01-guest-standing.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249992609024048,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "02-guest-crouched.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "03-guest-standing-again.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "04-walk-forward.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02500000037252903,
+            "z": -0.3318999707698822
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 2.200000047683716
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02500000037252903,
+            "z": -0.4308999478816986
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 2.200000047683716
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "04-walk-back.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02500000037252903,
+            "z": -1.2991000413894653
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": -2.200000047683716
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02500000037252903,
+            "z": -1.167099952697754
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": -2.200000047683716
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "04-walk-left.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.38189998269081116,
+            "y": 0.02500000037252903,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": -2.200000047683716,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.48089998960494995,
+            "y": 0.02500000037252903,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": -2.200000047683716,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "04-walk-right.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 1.1511000394821167,
+            "y": 0.02500000037252903,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 2.200000047683716,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 1.382099986076355,
+            "y": 0.02500000037252903,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 2.200000047683716,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "05-air-crouch.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.6399463415145874,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": 3.924553871154785,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": false
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.5788280963897705,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": 4.224554061889648,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": false
+        }
+      ]
+    },
+    {
+      "image": "06-chair-priority.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02500000037252903,
+            "z": -1.850000023841858
+          },
+          "velocity": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "seated": true,
+          "crouched": true,
+          "grounded": false
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02500000037252903,
+            "z": -1.850000023841858
+          },
+          "velocity": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "seated": true,
+          "crouched": true,
+          "grounded": false
+        }
+      ]
+    },
+    {
+      "image": "07-host-standing.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "08-host-crouched.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": true,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ]
+    },
+    {
+      "image": "09-host-standing-again.png",
+      "host": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.25,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ],
+      "guest": [
+        {
+          "index": 0,
+          "position": {
+            "x": -2.249999761581421,
+            "y": 0.02499988302588463,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        },
+        {
+          "index": 1,
+          "position": {
+            "x": 0.75,
+            "y": 0.02499988116323948,
+            "z": -0.699999988079071
+          },
+          "velocity": {
+            "x": 0,
+            "y": -2,
+            "z": 0
+          },
+          "seated": false,
+          "crouched": false,
+          "grounded": true
+        }
+      ]
+    }
+  ],
+  "preservation": {
+    "unchangedFiles": [
+      "Assets/HalliGalliMovement/Demo/BellRunCourse.unity",
+      "Assets/HalliGalliMovement/Demo/ClimbCourse.unity",
+      "Assets/HalliGalliMovement/Demo/SurfCourse.unity",
+      "Assets/HalliGalliMovement/Demo/FactoryCourse.unity",
+      "Assets/HalliGalliMovement/Demo/PyramidSurfCourse.unity",
+      "Assets/HalliGalliMovement/Demo/MovementLab.unity",
+      "Assets/HalliGalliMovement/Demo/CombatPractice.unity",
+      "Assets/HalliGalliMovement/Demo/UserMapCourse.unity",
+      "Assets/HalliGalliMovement/Demo/RaceCourse.unity",
+      "Assets/HalliGalliMovement/Demo/ClockworkCourse.unity",
+      "Packages/manifest.json",
+      "Packages/packages-lock.json",
+      "ProjectSettings/ProjectSettings.asset",
+      "ProjectSettings/EditorBuildSettings.asset",
+      "Assets/HalliGalliMovement/Art/CustomMotions.asset",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchIdle.anim",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchIdle.anim.meta",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkForward.anim",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkForward.anim.meta",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkBack.anim",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkBack.anim.meta",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkLeft.anim",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkLeft.anim.meta",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkRight.anim",
+      "Assets/HalliGalliMovement/Art/Motions/Body_CrouchWalkRight.anim.meta"
+    ],
+    "playerPrefs": {
+      "originalCount": 95,
+      "restoredCount": 95,
+      "mismatches": 0
+    },
+    "ownedPlayersRemaining": 0
+  },
+  "limits": [
+    "No internet Relay, long-duration or packet-loss validation",
+    "No public release or launcher update"
+  ]
+}
