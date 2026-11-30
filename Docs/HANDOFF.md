@@ -8,7 +8,7 @@
 
 ### Roblox 이식(핵심 게임) · 2026-11-30 · 별도 저장소
 
-- 사용자가 할리갈리런을 Roblox로 만들기로 하고 **핵심 게임부터 새 코드 프로젝트**를 선택했습니다. 이 Unity 저장소는 변경하지 않고 형제 폴더 **`C:\Users\mbc\Documents\ao\halligalli-roblox`**(Rojo 7.7.1, Luau strict, 로컬 git `0358356`, 원격 없음)에 만들었습니다. 설계·규칙 근거는 그곳의 `docs/DESIGN.md`, `docs/RULES.md`(Unity 코드 인용)입니다.
+- 사용자가 할리갈리런을 Roblox로 만들기로 하고 **핵심 게임부터 새 코드 프로젝트**를 선택했습니다. 이 Unity 저장소는 변경하지 않고 형제 폴더 **`C:\Users\mbc\Documents\ao\halligalli-roblox`**(Rojo 7.7.1, Luau strict)에 만들었습니다. 집에서 이어 하도록 **비공개 GitHub 저장소 `alphamon1114/halligalli-roblox`의 `master`(`0358356`)**에 올렸습니다. 새 PC에서는 클론 후 `tools/install-tools.ps1`로 도구를 받고, `tools/check.ps1`로 `build/HalliGalliRun.rbxl`을 만듭니다(`.tools`·`build`는 커밋하지 않음). 설계·규칙 근거는 그곳의 `docs/DESIGN.md`, `docs/RULES.md`(Unity 코드 인용)입니다. Studio MCP는 새 PC에서도 Studio의 “Studio를 MCP 서버로 사용”을 켜고 omp에 `Roblox_Studio`(`cmd /c %LOCALAPPDATA%\Roblox\mcp.bat`)를 등록해야 합니다.
 - 범위: 카드 56장 규칙(정확히 5·첫 기립 판정 고정·잘못 기립 패널티·2인 마지막 카드·공개 더미 전체 획득·승리), 의자 착석/E 기립/종/자동 재착석, 공식 **첫걸음** 코스(대기 부두 체크포인트·엇박 이동 발판 2개·종 z=33.8), 테이블 AI, **다른 사람에게 보이는 웅크리기**(속성 복제 + 모든 클라이언트의 절차적 R15 자세). Unity 1m = 3.5 stud.
 - 사용자 지정 역할: 총괄·맵/자세 모델링 Claude 5.5, 코드 GPT‑6.1 Terra, 검수 GPT‑6 Astra. Astra 검수 3회로 AI 이동 발판 대기 무한루프, 동시 종 입력이 잘못 기립이 되는 문제, 순간이동 종, AI 물리 소유권, 웅크림 체크포인트·입력 유실 등을 수정했고 마지막 판정은 **correct**입니다. 이를 위해 omp `modelRoles.task`를 잠시 Terra로 바꿨다가 원래 값(`gpt-6-astra:xhigh`)으로 복원했습니다.
 - **당일 검증**: `tools/check.ps1` — 규칙 단위 검사 **17/17**, `rojo build` 성공, Roblox API 정의로 `luau-lsp` strict 분석 오류 0.
