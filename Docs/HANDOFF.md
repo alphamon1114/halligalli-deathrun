@@ -11,6 +11,8 @@
 - 사용자가 PC 용량 때문에 이 Unity 폴더 삭제를 요청했고, 삭제 전에 미커밋·미푸시·stash 없음, 태그 15개 원격 존재, LFS 780개 파일 서버 존재(재업로드 0B)를 확인했습니다. 삭제 도중 사용자가 “티배깅까지 배포해야 한다”고 해 중단했습니다. **`Exports`(1.0.10 지스타 제출·오프라인 데모 ZIP 약 4GB)와 `Build`(과거 빌드·검사 원시 로그)는 이미 삭제되어 되돌릴 수 없습니다.** 같은 경로에서 GitHub `main`(`66ec758`)과 LFS를 다시 받아 복구하고 Library는 새로 가져왔습니다. 남은 로컬 검사 폴더는 `.git/info/exclude`로 제외했습니다.
 - `GameRelease.Version`과 bundleVersion을 **1.0.15**로 올렸습니다. 코드 변경은 이전에 검증한 `CourseBodyAnimator` 웅크림 표시뿐이라 프로토콜은 **46 유지**입니다(1.0.12/1.0.13이 같은 프로토콜 45였던 선례). 구 1.0.14는 최신 버전 판정에서 차단됩니다.
 - **당일 출시 검사·빌드**: 런처 안전 **31/31**, Unity 최신 버전 계약 `RELEASE_GATE_CONTRACT_VERIFIED version=1.0.15 protocol=46`, 저장 씬 Windows 빌드·런처·패키징 통과(`Build-Release.ps1`). ZIP **216개 파일**, SHA256 `5d22f0cc90cc2bf48c45d9e14051ff04afc3db92222e4c5a2821147a7611e33f`. 빌드된 `Assembly-CSharp.dll`에 상대 웅크림 이동 분기가 포함된 것을 확인했습니다. 씬·맵·물리 재생성은 하지 않았습니다.
+- **게시**: 소스 `7db4733`을 `main`에 푸시하고 `Publish-Release.ps1`로 [v1.0.15](https://github.com/alphamon1114/halligalli-deathrun/releases/tag/v1.0.15)를 latest로 게시했습니다. 공개 latest 매니페스트가 1.0.15/46을 반환하고, 내려받은 공개 ZIP의 SHA256·크기(547,933,392바이트)가 로컬과 일치하며 런처 에셋도 존재합니다.
+- **게시 후 2인 확인(당일)**: 최신 버전 검사가 허용된 1.0.15 플레이어 둘을 로컬 루프백으로 연결해 참가자의 웅크림·웅크림 앞 이동(2.2m/s)·다시 서기가 호스트 화면의 상대 모델에 보이는 것을 확인했습니다. 캡처와 기록은 `TestResults/release-1.0.15-public/`, PlayerPrefs 95개 복원. 인터넷 Relay와 설치된 1.0.14 런처 UI 업데이트는 이번에 실행하지 않았습니다. **함께 플레이할 사람 모두 런처에서 업데이트하세요.**
 
 ### Roblox 이식(핵심 게임) · 2026-11-30 · 별도 저장소
 

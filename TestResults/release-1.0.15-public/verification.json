@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "release": "https://github.com/alphamon1114/halligalli-deathrun/releases/tag/v1.0.15",
+  "sourceCommit": "7db47330fc03204ee5f31a4a247e2490b841b3c6",
+  "latestManifest": {"version": "1.0.15", "protocol": 46},
+  "publicZip": {"sha256": "5d22f0cc90cc2bf48c45d9e14051ff04afc3db92222e4c5a2821147a7611e33f", "size": 547933392, "matchesLocal": true},
+  "launcherAsset": "present",
+  "twoPlayerLoopbackSmoke": {"build": "Build/Windows 1.0.15 (same files as the published ZIP)", "remoteCrouchVisible": true, "remoteCrouchWalkVelocityZ": 2.2, "remoteUncrouch": true, "captures": ["remote-crouch.png", "remote-standing.png"]},
+  "playerPrefs": {"original": 95, "restored": 95, "mismatches": 0},
+  "notRun": ["internet Relay", "launcher UI update from installed 1.0.14"]
+}
