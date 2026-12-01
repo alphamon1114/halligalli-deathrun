@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "version": "1.0.15",
+  "protocol": 46,
+  "change": "Remote players show crouch idle / crouch walk poses (CourseBodyAnimator)",
+  "launcherSafety": "31/31",
+  "releaseContract": "RELEASE_GATE_CONTRACT_VERIFIED version=1.0.15 protocol=46",
+  "manifest": {
+    "schemaVersion":  1,
+    "version":  "1.0.15",
+    "protocol":  46,
+    "archiveName":  "BellRun-Windows-1.0.15.zip",
+    "downloadUrl":  "https://github.com/alphamon1114/halligalli-deathrun/releases/download/v1.0.15/BellRun-Windows-1.0.15.zip",
+    "sha256":  "5d22f0cc90cc2bf48c45d9e14051ff04afc3db92222e4c5a2821147a7611e33f",
+    "size":  547933392,
+    "entryPoint":  "HalliGalliMovement.exe"
+}
+}
